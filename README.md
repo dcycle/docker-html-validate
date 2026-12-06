@@ -32,3 +32,5 @@ Resources
 
  * [This image on Docker.io](https://hub.docker.com/r/dcycle/html-validate/)
  * [Stack Overflow: Use HTML Tidy to just indent HTML code?](https://stackoverflow.com/questions/7151180)
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
